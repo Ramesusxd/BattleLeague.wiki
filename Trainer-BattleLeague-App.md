@@ -54,26 +54,26 @@ Contributing
 
 If you would like to contribute to the BattleLeague app, please follow these steps:
 
-    Fork the repository
-    Create a new branch:
+Fork the repository
+Create a new branch:
 
 
 
-git checkout -b feature/my-feature
+    git checkout -b feature/my-feature
 
-    Make your changes and commit them:
+Make your changes and commit them:
 
 
 
-git commit -m "Add some feature"
+    git commit -m "Add some feature"
 
-    Push to the branch:
+Push to the branch:
 
-perl
 
-git push origin feature/my-feature
 
-    Submit a pull request
+    git push origin feature/my-feature
+
+Submit a pull request
 
 Credits
 
