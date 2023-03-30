@@ -34,22 +34,20 @@ git clone https://github.com/[your_username]/battleleague.git
     Navigate to the project directory:
 
 
-cd battleleague
+     cd battleleague
 
-    Install the dependencies:
+Install the dependencies:
 
-npm install
+     npm install
 
-    Start the server:
+Start the server:
 
-npm start
+     npm start
 
-    Start the client:
+Start the client:
 
-
-
-cd client
-npm start
+     cd client
+     npm start
 
 The app should now be running on http://localhost:3000/.
 Contributing
@@ -59,13 +57,13 @@ If you would like to contribute to the BattleLeague app, please follow these ste
     Fork the repository
     Create a new branch:
 
-bash
+
 
 git checkout -b feature/my-feature
 
     Make your changes and commit them:
 
-sql
+
 
 git commit -m "Add some feature"
 
