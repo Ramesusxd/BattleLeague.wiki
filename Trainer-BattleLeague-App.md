@@ -27,13 +27,12 @@ To install and run the BattleLeague app on your local machine, follow these step
 
 Clone the repository to your local machine:
 
-bash
+
 
 git clone https://github.com/[your_username]/battleleague.git
 
     Navigate to the project directory:
 
-bash
 
 cd battleleague
 
@@ -43,13 +42,11 @@ npm install
 
     Start the server:
 
-sql
-
 npm start
 
     Start the client:
 
-bash
+
 
 cd client
 npm start
